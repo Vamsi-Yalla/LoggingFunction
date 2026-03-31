@@ -1,0 +1,15 @@
+server:
+  port: "8081"
+
+logging:
+  file:
+    name: C:\Users\Vamsi\Documents\Log\app.log
+  level:
+   root: INFO
+   com.example.logging: DEBUG
+  pattern:
+    file: "%d{HH:mm:ss} [%level] %logger - %msg%n"
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 7   

@@ -1,0 +1,125 @@
+2026-03-31 18:58:12 [INFO] com.example.logging.LoggingApplicationTests - Starting LoggingApplicationTests using Java 25.0.1 with PID 9148 (started by Vamsi in C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging)
+2026-03-31 18:58:12 [DEBUG] com.example.logging.LoggingApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-03-31 18:58:12 [INFO] com.example.logging.LoggingApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-03-31 18:58:14 [INFO] com.example.logging.LoggingApplicationTests - Started LoggingApplicationTests in 1.798 seconds (process running for 3.42)
+2026-03-31 18:58:24 [INFO] com.example.logging.LoggingApplication - Starting LoggingApplication using Java 25.0.1 with PID 28668 (C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging\target\classes started by Vamsi in C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging)
+2026-03-31 18:58:24 [DEBUG] com.example.logging.LoggingApplication - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-03-31 18:58:24 [INFO] com.example.logging.LoggingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-31 18:58:24 [INFO] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-31 18:58:24 [INFO] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-31 18:58:25 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-31 18:58:25 [INFO] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-31 18:58:25 [INFO] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-31 18:58:25 [INFO] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-03-31 18:58:25 [INFO] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 751 ms
+2026-03-31 18:58:25 [INFO] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-31 18:58:25 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-31 18:58:25 [INFO] com.example.logging.LoggingApplication - Started LoggingApplication in 1.633 seconds (process running for 2.351)
+2026-03-31 18:58:47 [INFO] org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-03-31 18:58:47 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-31 18:58:47 [INFO] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-03-31 18:58:47 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-31 18:58:47 [INFO] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-03-31 18:58:53 [INFO] com.example.logging.LoggingApplication - Starting LoggingApplication using Java 25.0.1 with PID 28328 (C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging\target\classes started by Vamsi in C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging)
+2026-03-31 18:58:53 [DEBUG] com.example.logging.LoggingApplication - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-03-31 18:58:53 [INFO] com.example.logging.LoggingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-31 18:58:53 [INFO] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-31 18:58:53 [INFO] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-31 18:58:53 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-31 18:58:53 [INFO] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-31 18:58:53 [INFO] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-31 18:58:53 [INFO] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-03-31 18:58:53 [INFO] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 834 ms
+2026-03-31 18:58:54 [INFO] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-31 18:58:54 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-31 18:58:54 [INFO] com.example.logging.LoggingApplication - Started LoggingApplication in 1.713 seconds (process running for 2.376)
+2026-03-31 18:59:54 [INFO] org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-03-31 18:59:54 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-31 18:59:54 [INFO] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-03-31 18:59:54 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-31 18:59:54 [INFO] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:00:20 [INFO] com.example.logging.LoggingApplication - Starting LoggingApplication using Java 25.0.1 with PID 20856 (C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging\target\classes started by Vamsi in C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging)
+2026-03-31 19:00:20 [DEBUG] com.example.logging.LoggingApplication - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-03-31 19:00:20 [INFO] com.example.logging.LoggingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-31 19:00:20 [INFO] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-31 19:00:20 [INFO] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-31 19:00:21 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-31 19:00:21 [INFO] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:00:21 [INFO] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-31 19:00:21 [INFO] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-03-31 19:00:21 [INFO] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 766 ms
+2026-03-31 19:00:21 [INFO] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:00:21 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-31 19:00:21 [INFO] com.example.logging.LoggingApplication - Started LoggingApplication in 1.638 seconds (process running for 2.297)
+2026-03-31 19:01:20 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-31 19:01:20 [INFO] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-31 19:01:20 [INFO] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-31 19:01:20 [INFO] com.example.logging.controller.UserController - testing he logging
+2026-03-31 19:01:20 [DEBUG] com.example.logging.controller.UserController - debug is working
+2026-03-31 19:01:31 [INFO] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 3 class path changes (3 additions, 0 deletions, 0 modifications)
+2026-03-31 19:01:31 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-31 19:01:31 [INFO] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:01:31 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-31 19:01:31 [INFO] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:01:31 [INFO] com.example.logging.LoggingApplication - Starting LoggingApplication using Java 25.0.1 with PID 20856 (C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging\target\classes started by Vamsi in C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging)
+2026-03-31 19:01:31 [DEBUG] com.example.logging.LoggingApplication - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-03-31 19:01:31 [INFO] com.example.logging.LoggingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-31 19:01:31 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-31 19:01:31 [INFO] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:01:31 [INFO] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-31 19:01:31 [INFO] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-03-31 19:01:31 [INFO] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 293 ms
+2026-03-31 19:01:32 [INFO] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:01:32 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-31 19:01:32 [INFO] com.example.logging.LoggingApplication - Started LoggingApplication in 0.414 seconds (process running for 72.501)
+2026-03-31 19:01:32 [INFO] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2026-03-31 19:02:12 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-31 19:02:12 [INFO] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-31 19:02:12 [INFO] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-03-31 19:02:12 [INFO] com.example.logging.controller.UserController - testing he logging
+2026-03-31 19:02:12 [DEBUG] com.example.logging.controller.UserController - debug is working
+2026-03-31 19:05:42 [INFO] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-03-31 19:05:42 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-31 19:05:42 [INFO] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:05:42 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-31 19:05:42 [INFO] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:05:42 [INFO] com.example.logging.LoggingApplication - Starting LoggingApplication using Java 25.0.1 with PID 20856 (C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging\target\classes started by Vamsi in C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging)
+2026-03-31 19:05:42 [DEBUG] com.example.logging.LoggingApplication - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-03-31 19:05:42 [INFO] com.example.logging.LoggingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-31 19:05:43 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-31 19:05:43 [INFO] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:05:43 [INFO] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-31 19:05:43 [INFO] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-03-31 19:05:43 [INFO] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 188 ms
+2026-03-31 19:05:43 [INFO] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:05:43 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-31 19:05:43 [INFO] com.example.logging.LoggingApplication - Started LoggingApplication in 0.349 seconds (process running for 323.634)
+2026-03-31 19:05:43 [INFO] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2026-03-31 19:05:48 [INFO] org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-03-31 19:05:48 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-31 19:05:48 [INFO] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:05:48 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-31 19:05:48 [INFO] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:07:14 [INFO] com.example.logging.LoggingApplication - Starting LoggingApplication using Java 25.0.1 with PID 20212 (C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging\target\classes started by Vamsi in C:\Users\Vamsi\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\Logging)
+2026-03-31 19:07:14 [DEBUG] com.example.logging.LoggingApplication - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-03-31 19:07:14 [INFO] com.example.logging.LoggingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-31 19:07:14 [INFO] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-31 19:07:14 [INFO] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-31 19:07:15 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-03-31 19:07:15 [INFO] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:07:15 [INFO] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-31 19:07:15 [INFO] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-03-31 19:07:15 [INFO] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1028 ms
+2026-03-31 19:07:15 [INFO] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:07:15 [INFO] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-03-31 19:07:15 [INFO] com.example.logging.LoggingApplication - Started LoggingApplication in 2.021 seconds (process running for 2.735)
+2026-03-31 19:08:39 [INFO] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-31 19:08:39 [INFO] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-31 19:08:39 [INFO] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-03-31 19:08:39 [INFO] com.example.logging.controller.UserController - testing he logging
+2026-03-31 19:08:39 [DEBUG] com.example.logging.controller.UserController - debug is working
+2026-03-31 19:55:01 [INFO] org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-03-31 19:55:01 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-31 19:55:01 [INFO] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-03-31 19:55:01 [INFO] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-03-31 19:55:01 [INFO] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
